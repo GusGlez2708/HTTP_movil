@@ -21,7 +21,7 @@ dependencies:
   flutter_bloc: ^8.1.5 # Si usaste VGC
   flutter_riverpod: ^2.5.1 # Asegúrate de tener una versión reciente
   freezed_annotation: ^2.4.1
-  go_router: ^14.1.4 # Si lo usaste en el primer proyecto
+  go_router: ^16.3.0 # Si lo usaste en el primer proyecto
   # Nuevas dependencias para caché local
   hive: ^2.2.3
   hive_flutter: ^1.1.0
