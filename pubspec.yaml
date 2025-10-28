@@ -16,7 +16,7 @@ dependencies:
   bloc_concurrency: ^0.2.5 # Si usaste VGC
   dio: ^5.4.3+1
   # Nueva dependencia para reintentos automáticos
-  dio_smart_retry: ^6.0.0
+  dio_smart_retry: ^7.0.1
   equatable: ^2.0.5
   flutter_bloc: ^8.1.5 # Si usaste VGC
   flutter_riverpod: ^2.5.1 # Asegúrate de tener una versión reciente
