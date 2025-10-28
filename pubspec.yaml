@@ -12,13 +12,13 @@ dependencies:
     sdk: flutter
   flutter_localizations:
     sdk: flutter
-  bloc: ^8.1.4 # Si usaste VGC, si no, puedes quitarlo si no lo usas
-  bloc_concurrency: ^0.2.5 # Si usaste VGC
+  bloc: ^9.1.0 # Si usaste VGC, si no, puedes quitarlo si no lo usas
+  bloc_concurrency: ^0.3.0 # Si usaste VGC
   dio: ^5.4.3+1
   # Nueva dependencia para reintentos automáticos
   dio_smart_retry: ^6.0.0
   equatable: ^2.0.5
-  flutter_bloc: ^8.1.5 # Si usaste VGC
+  flutter_bloc: ^9.1.1 # Si usaste VGC
   flutter_riverpod: ^2.5.1 # Asegúrate de tener una versión reciente
   freezed_annotation: ^2.4.1
   go_router: ^14.1.4 # Si lo usaste en el primer proyecto
@@ -41,7 +41,7 @@ dev_dependencies:
   # Nueva dependencia para generar código Hive
   hive_generator: ^2.0.1
   # Si usaste VGC o quieres tests:
-  bloc_test: ^9.1.7
+  bloc_test: ^10.0.0
   mocktail: ^1.0.4
   flutter_lints: ^6.0.0 # O very_good_analysis si usaste VGC
 
